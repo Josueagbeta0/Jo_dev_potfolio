@@ -32,10 +32,9 @@ Si vous souhaitez explorer le code ou le faire tourner sur votre machine :
 
 ### 1. Cloner le dépôt
 ```bash
-git clone https://github.com/Josueagbeta0/KAZA.git
-cd KAZA
+git clone https://github.com/Josueagbeta0/Jo_dev_potfolio.git
+cd Jo_dev_potfolio
 ```
-*(Assurez-vous d'utiliser le bon lien vers votre dépôt GitHub)*
 
 ### 2. Installer les dépendances
 ```bash
@@ -47,6 +46,21 @@ npm install
 npm run dev
 ```
 Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur pour voir le résultat.
+
+## ☁️ Déploiement sur Vercel
+
+1. Connectez-vous sur https://vercel.com
+2. Cliquez sur "New Project"
+3. Importez le dépôt `https://github.com/Josueagbeta0/Jo_dev_potfolio`
+4. Autorisez Vercel à accéder à votre dépôt GitHub si nécessaire
+5. Laissez les réglages par défaut pour Next.js
+6. Cliquez sur "Deploy"
+
+Vercel détecte automatiquement Next.js et utilise :
+- Build command : `npm run build`
+- Output directory : `.next`
+
+Après déploiement, votre site sera accessible à l'URL fournie par Vercel.
 
 ## ✉️ Contact
 
